@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<head>
+    <title>
+        NAVIGATION BAR
+    </title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:white;
+            margin: 0px;
+            padding: 0px;
+        }
+        
+        ul{
+            list-style-type:circle;
+            display: block;
+            padding: 20px;
+            margin: 15px;
+            background-color: black;
+            text-align: center;
+            border-radius: 50px;
+        
+        }
+
+        li{
+            
+            display: inline;
+            flex-direction: row;
+            display: inline-block;
+            
+        }
+
+        li a{
+            color:white;
+            padding: 10px;
+            text-decoration: none;
+            gap:10px;
+            
+            
+        }
+        li a:hover{
+            background-color:goldenrod;
+            border-radius: 50px;
+            
+        }
+        .container{
+            display:flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 150px;
+        }
+
+    .largebox, .smallbox{
+        background: linear-gradient(to bottom right, yellow, rgb(157, 179, 15));
+        border-radius: 15px;
+        align-items: center;
+        display:flex;
+        text-align: center;
+        font-size:15px;
+        justify-content: center;
+        color: black;            
+    }
+    .largebox{
+        width: 250px;
+        height: 300px;
+    }
+    .smallbox{
+        width: 250px;
+        height: 120px;
+    
+    }
+    .smallboxes{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    </style>
+</head>
+<body> 
+    <ul>
+        <li>
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+            <a href="#help">HELP</a>
+            
+        </li>
+    </ul>
+
+    <div class="container">
+        <div class="largebox">Large task box</div>
+        <div class="smallboxes">
+            <div class="smallbox">Small task box</div>
+            <div class="smallbox">Small task box2</div>
+        </div>
+    </div>
+    
+</body>
